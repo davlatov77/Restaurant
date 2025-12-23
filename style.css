@@ -1,0 +1,326 @@
+* {
+  margin: 0;
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  top: -100%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #ff5600;
+  border-radius: 2px;
+  transition: 0.3s;
+
+}
+
+.card:hover::before {
+  top: 0;
+}
+
+.card:hover {
+  color: white;
+}
+
+.qqq {
+  background-image: url(https://preview.colorlib.com/theme/allfood/assets/img/hero/h1_hero.png);
+  width: 1521px;
+  height: 1050px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  object-fit: cover;
+
+}
+
+.www {
+  background-image: url(https://preview.colorlib.com/theme/allfood/assets/img/gallery/section_bg01.png.webp);
+  width: 100%;
+  height: 50vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  object-fit: cover;
+}
+
+.rrr {
+  background-image: url("https://preview.colorlib.com/theme/allfood/assets/img/gallery/gallery1.png.webp");
+  width: 600px;
+  height: 80vh;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.rrr::before {
+  content: "";
+  background: rgba(0, 0, 0, 0.6);
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: 0.5s;
+}
+
+.rrr:hover::before {
+  opacity: 1;
+}
+
+.ttt {
+  color: white;
+  text-align: center;
+  padding-top: 100px;
+  position: absolute;
+  bottom: -100%;
+  transition: 0.5s;
+  left: 23%;
+  opacity: 0;
+}
+
+.rrr:hover .ttt {
+  bottom: 40%;
+  left: 23%;
+  opacity: 1;
+}
+
+
+
+
+.yyy:hover .uuu {
+  bottom: 40%;
+  left: 23%;
+  opacity: 1;
+}
+
+.yyy {
+  background-image: url(https://preview.colorlib.com/theme/allfood/assets/img/gallery/gallery2.png.webp);
+  width: 500px;
+  height: 80vh;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+  
+}
+
+.yyy::before {
+  content: "";
+  background: rgba(0, 0, 0, 0.6);
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: 0.5s;
+}
+
+.yyy:hover::before {
+  opacity: 1;
+}
+
+.uuu {
+  color: white;
+  text-align: center;
+  padding-top: 100px;
+  position: absolute;
+  bottom: -100%;
+  transition: 0.5s;
+  left: 23%;
+  opacity: 0;
+}
+
+.yyy:hover .uuu {
+  bottom: 40%;
+  left: 23%;
+  opacity: 1;
+}
+
+.aaa {
+  width: 100%;
+  height: 292px;
+  cursor: pointer;
+}
+
+.ppp {
+  background-image: url(https://preview.colorlib.com/theme/allfood/assets/img/gallery/section_bg04.png);
+  width: 100%;
+  height: 70vh;
+  text-align: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  object-fit: cover;
+}
+
+.ddd {
+  background-image: url(https://preview.colorlib.com/theme/allfood/assets/img/gallery/section_bg03.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 90vh;
+  object-fit: cover;
+  margin-bottom: 200px;
+}
+
+.fff {
+  background-image: url(https://preview.colorlib.com/theme/allfood/assets/img/gallery/blog1.png);
+  width: 400px;
+  border-radius: 9px;
+  height: 100vh;
+  background-repeat: no-repeat;
+  cursor: pointer;
+}
+
+.fff:hover .ggg {
+  background-color: #ff5600;
+  color: white;
+}
+
+
+.hhh {
+  background-image: url(https://preview.colorlib.com/theme/allfood/assets/img/gallery/blog2.png);
+  width: 400px;
+  border-radius: 9px;
+  height: 100vh;
+  background-repeat: no-repeat;
+  cursor: pointer;
+}
+
+.hhh:hover .ggg {
+  background-color: #ff5600;
+  color: white;
+}
+
+.jjj {
+  background-image: url(https://preview.colorlib.com/theme/allfood/assets/img/gallery/blog3.png);
+  width: 400px;
+  border-radius: 9px;
+  height: 100vh;
+  background-repeat: no-repeat;
+  cursor: pointer;
+}
+
+.jjj:hover .ggg {
+  background-color: #ff5600;
+  color: white;
+}
+
+.bgg {
+  background-image: url(https://preview.colorlib.com/theme/allfood/assets/img/gallery/section_bg02.png.webp);
+  background-size: cover;
+  height: 100vh;
+  width: 100%;
+}
+
+.lll {
+  margin-top: -12px;
+}
+
+.kkk {
+  background-image: url(https://preview.colorlib.com/theme/allfood/assets/img/gallery/gallery4.png.webp);
+  width: 100%;
+  height: 100vh;
+  cursor: pointer;
+  background-repeat: no-repeat;
+  text-align: center;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.kkk::before {
+  content: "";
+  background: rgba(0, 0, 0, 0.6);
+  width: 100%;
+  height: 50%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: 0.5s;
+}
+
+.kkk:hover::before {
+  opacity: 1;
+}
+
+.zzz {
+  color: white;
+  text-align: center;
+  padding-top: 100px;
+  position: absolute;
+  bottom: 100%;
+  transition: 0.5s;
+  left: 23%;
+  opacity: 0;
+}
+
+.kkk:hover .zzz {
+  bottom: 60%;
+  left: 23%;
+  opacity: 1;
+}
+.vvv:hover {
+ transform: translateX(8px);
+ transition: 1s;
+}
+
+.ccc {
+  background-image: url(https://preview.colorlib.com/theme/allfood/assets/img/gallery/gallery3.png.webp);
+  width: 570px;
+  height: 35vh;
+  background-repeat: no-repeat;
+  text-align: center;
+  background-position: center;
+  color: white;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  margin-top: -400px;
+}
+
+.ccc::before {
+  content: "";
+  background: rgba(0, 0, 0, 0.6);
+  width: 100%;
+  height: 35vh;
+  position: absolute;
+  top: 0;
+  
+  left: 0;
+  opacity: 0;
+  transition: 0.5s;
+}
+
+.ccc:hover::before {
+  opacity: 1;
+}
+
+.cvv {
+  color: white;
+  text-align: center;
+  padding-top: 100px;
+  position: absolute;
+  top: -100px;
+  transition: 0.5s;
+  left: 23%;
+  opacity: 0;
+}
+
+.ccc:hover .cvv {
+  bottom: 50%;
+  left: 23%;
+  opacity: 1;
+}
+
